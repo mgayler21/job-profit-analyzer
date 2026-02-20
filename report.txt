@@ -1,0 +1,13 @@
+=== Roofing Job Stats ===
+Generated: 2026-02-20 13:16:27
+Total Jobs: 5
+Total Profit: $39,630.00
+Average Profit: $7,926.00
+
+Best Job: James K - $10,200.00
+Worst Job: Mike T - $5,400.00
+
+Top 3 Jobs:
+1. James K - $10,200.00
+2. Sarah L - $9,200.00
+3. Jim G - $8,130.00
